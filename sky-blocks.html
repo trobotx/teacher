@@ -1,0 +1,27 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>하늘 블록 | 하늘 정보교실</title><link rel="stylesheet" href="assets/style.css">
+<style>
+body{background:#eff7ff;min-height:100vh}header{background:white}
+main{max-width:620px;margin:auto;padding:16px}
+.top,.score,.controls{display:flex;align-items:center;justify-content:space-between;gap:6px}
+h1{font:bold 26px sans-serif;margin:6px 0}.top a{text-decoration:underline;color:#185595}
+.score{margin:8px 0;font-size:15px}.score b{color:#075fbf}
+.board{position:relative;width:min(100%, 36vh,340px);margin:auto}
+canvas{display:block;width:100%;border-radius:14px;background:#102e59}
+#veil{position:absolute;inset:0;background:#072454ba;color:white;border-radius:14px;text-align:center;align-content:center;padding:12px}
+button{border:0;border-radius:10px;cursor:pointer;background:#1262b5;color:white;font:bold 16px sans-serif;padding:12px;touch-action:manipulation}
+button:active{background:#063e78}button:disabled{opacity:.55;cursor:default}
+#go{background:white;color:#124b91;margin-top:16px}
+.controls{max-width:450px;margin:12px auto}.controls button{flex:1;padding:13px 1px;font-size:15px}
+p{font-size:15px;margin:7px 0;color:#33577b}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="index.html"><b>&lt;/&gt;</b>하늘 정보교실</a><nav aria-label="주 메뉴"><a href="index.html">Home</a><a href="profile.html">Profile</a><a href="game.html" aria-current="page">Game</a><a href="about.html">About</a></nav></div></header>
+<main><div class="top"><h1>하늘 블록</h1><a href="game.html">게임 목록으로</a></div>
+<div class="score"><span>점수 <b id="points">0</b></span><span>단계 <b id="level">1</b></span><button id="pause" disabled>일시정지</button></div>
+<div class="board"><canvas width="480" height="840" aria-label="8열 14행 블록 게임판"></canvas>
+<div id="veil"><h2 id="message" aria-live="polite">하늘 블록</h2><button id="go">게임 시작</button></div></div>
+<div class="controls"><button data-key="ArrowLeft">왼쪽</button><button data-key="ArrowRight">오른쪽</button><button data-key="ArrowUp">회전</button><button data-key="ArrowDown">한 칸</button><button data-key="Space">낙하</button></div>
+<p>가로 한 줄은 100점, 같은 색 2×2 정사각형은 60점입니다. 빈칸이 생기면 위의 블록이 떨어져 연쇄 점수를 얻을 수 있어요.</p>
+<p>← → 이동 · ↑ 회전 · ↓ 한 칸 내리기 · Space 즉시 낙하 · P 일시정지</p>
+</main><script src="assets/blocks.js"></script></body></html>
