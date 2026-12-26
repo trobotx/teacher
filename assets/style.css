@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+html{scroll-padding-top:20px;background:white}
+body{margin:0;color:#152f52;font:16px/1.7 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1100px,89%);margin:auto}
+header .wrap,nav,.logo,footer .wrap,.title{display:flex;align-items:center;justify-content:space-between}
+.logo{gap:11px;font-size:21px;font-weight:800;letter-spacing:-1px}
+.logo b{font:bold 22px monospace;color:#0960bf;letter-spacing:-3px;padding-right:3px}
+nav{gap:clamp(20px,4vw,52px)}
+nav a{padding:23px 0 20px;font-weight:600;border-bottom:3px solid transparent}
+nav a:hover,nav [aria-current]{color:#075fbf;border-color:currentColor}
+.sky{background:linear-gradient(90deg,#003a8270,transparent 68%),url(sky.png) center 48%/cover #08569f;color:white}
+.sky .wrap{padding:clamp(68px,7vw,108px) 0 clamp(98px,10vw,164px)}
+.sky small{font:bold 14px Georgia,serif;letter-spacing:3px}
+h1,h2,h3,p{margin:0}
+h1{font-family:Batang,"Noto Serif KR",serif;font-size:clamp(38px,4.6vw,68px);letter-spacing:-.055em;line-height:1.26;margin:16px 0 19px;text-shadow:0 2px 16px #00448d44}
+.sky p{font-size:clamp(16px,1.4vw,20px);text-shadow:0 1px 5px #00346c}
+.cta{display:inline-block;background:white;color:#084eab;padding:11px 24px;border-radius:28px;margin-top:29px;font-weight:bold;box-shadow:0 4px 18px #00327220}
+.cta:hover{background:#e3f2ff}
+.sub .wrap{padding:60px 0 83px}
+.sub h1{font-size:clamp(36px,4vw,52px)}
+.content{padding:54px 0 85px}
+h2{font-size:30px;letter-spacing:-1.5px}
+.title{margin-bottom:21px;gap:8px;flex-wrap:wrap}
+.title span,footer{color:#526986;font-size:14px}
+details{border-top:1px solid #dae4ef}
+details:last-of-type{border-bottom:1px solid #dae4ef}
+summary{display:flex;align-items:center;gap:22px;cursor:pointer;padding:22px 5px;list-style:none;font-size:18px;font-weight:bold}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto;color:#30659a;font:24px Arial}
+details[open] summary:after{content:'−'}
+.tag{display:inline-block;background:#e6f1ff;color:#14569e;border-radius:6px;padding:4px 12px;font-size:14px;font-weight:bold;white-space:nowrap}
+details:nth-of-type(2) .tag{color:#11685e;background:#def6f0}
+details:nth-of-type(3) .tag{color:#604ca3;background:#f0ebff}
+.answer{padding:0 6px 24px;color:#405875;max-width:800px}
+pre{background:#112e50;color:#fff;padding:17px;border-radius:10px;overflow:auto;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+article{padding:26px;background:#f2f7fd;border-radius:16px}
+h3{margin:12px 0 8px;font-size:21px}
+article p,.intro{color:#435d79}
+.intro{max-width:760px;margin:12px 0 32px;font-size:18px}
+footer{background:#f2f7fd;padding:25px 0}
+footer .wrap{flex-wrap:wrap;gap:10px}
+footer a{font-weight:bold}
+@media(max-width:720px){
+header .wrap{flex-direction:column;padding-top:12px}
+nav{width:100%;gap:8px}
+nav a{padding:10px 3px;font-size:15px}
+.sky{background-position:66% center;background-image:linear-gradient(180deg,#00397e80,transparent 85%),url(sky.png)}
+.sky .wrap{padding:40px 0 210px}
+.sky p{max-width:80%;font-size:16px}
+.sky h1{font-size:clamp(30px,8vw,42px)}
+.sub .wrap{padding:34px 0 140px}
+.grid{grid-template-columns:1fr}
+summary{font-size:16px;gap:10px;padding:18px 0}
+.tag{font-size:13px;padding:4px 8px}
+.content{padding:36px 0 62px}h2{font-size:25px}
+}
+@media(max-width:720px){
+.sky{background-size:100% 100%,auto 76%;background-position:center,74% bottom;background-repeat:no-repeat;background-image:linear-gradient(#08569f 25%,#08569fda 34%,transparent 62%),url(sky.png)}
+.sky .wrap{padding-bottom:245px}
+.sub .wrap{padding-bottom:182px}
+}

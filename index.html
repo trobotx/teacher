@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INFORMATICS CLASS | 하늘 정보교실</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+<header><div class="wrap">
+<a class="logo" href="index.html"><b aria-hidden="true">&lt;/&gt;</b>하늘 정보교실</a>
+<nav aria-label="주 메뉴"><a href="index.html" aria-current="page">Home</a><a href="profile.html">Profile</a><a href="game.html">Game</a><a href="about.html">About</a></nav>
+</div></header>
+<main>
+<div class="sky "><div class="wrap">
+<small>INFORMATICS CLASS</small>
+<h1>생각을 코드로,<br>함께 여는 정보교실</h1>
+<p>파이썬부터 인공지능까지, 직접 만들며 배워요.</p><a class="cta" href="#materials">수업 자료 보기</a>
+</div></div>
+<div class="wrap content">
+<section id="materials" data-source="materials">
+<div class="title"><h2>수업 자료실</h2><span>예시 자료 · 제목을 눌러 펼쳐 보세요</span></div>
+<!-- Supabase 연동 예정: 공개 자료를 읽어 아래 details 단위로 출력 -->
+<details><summary><span class="tag">파이썬</span>반복문으로 별 계단 만들기</summary>
+<div class="answer">코드를 실행하기 전에 마지막 줄에 별이 몇 개 찍힐지 예상해 보세요.
+<pre><code>for i in range(1, 6):
+    print("*" * i)</code></pre>
+계단을 거꾸로 만들려면 range의 시작값, 종료값, 간격을 어떻게 바꿔야 할까요?
+<div data-attachments></div></div></details>
+<details><summary><span class="tag">데이터</span>우리 반 등교 시간, 평균으로 충분할까?</summary>
+<div class="answer">다섯 학생의 가상 통학 시간은 10분, 12분, 15분, 18분, 60분입니다. 평균과 중앙값을 각각 구하고, 어느 값이 다수 학생의 통학 시간을 더 잘 보여 주는지 설명해 보세요.<div data-attachments></div></div></details>
+<details><summary><span class="tag">인공지능</span>AI가 쓴 답변에서 근거 찾기</summary>
+<div class="answer">AI가 작성한 글에서 확인 가능한 주장 두 가지를 고르세요. 교과서나 공공기관 자료와 비교해 일치하는 부분과 근거가 부족한 부분을 표시한 뒤 출처를 기록하세요.<div data-attachments></div></div></details>
+</section>
+<!-- 교사 인증과 권한 검증 구현 후에만 활성화 -->
+<template id="material-editor">
+<form method="post" enctype="multipart/form-data">
+<label>제목 <input name="title" required></label>
+<label>분류 <input name="category" required></label>
+<label>내용 <textarea name="body" required></textarea></label>
+<label>첨부 파일 <input type="file" name="attachments" multiple></label>
+<button disabled>자료 게시</button>
+</form></template>
+</div>
+</main>
+<footer><div class="wrap"><span>하늘 정보교실 · 고등학교 정보</span><a href="#top">맨 위로</a></div></footer>
+</body></html>
